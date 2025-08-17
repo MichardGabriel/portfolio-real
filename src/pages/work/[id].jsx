@@ -1,8 +1,8 @@
 import Image from 'next/image';
 import { FiClock, FiTag } from 'react-icons/fi';
-import { workData } from '../../components/data/workData';
+import { workData } from '../../../components/data/workData';
 import { motion } from 'framer-motion';
-import { fadeIn } from '../../variants';
+import { fadeIn } from '../../../variants';
 function ProjectSingle(props) {
 	return (
 		<div className="w-screen h-screen overflow-y-auto bg-site page ">

@@ -1,5 +1,5 @@
-import SkillsSingle from '../../components/skills/SkillsSingle';
-import { skillsData } from '../../components/data/skillsData';
+import SkillsSingle from '../../../components/skills/SkillsSingle';
+import { skillsData } from '../../../components/data/skillsData';
 
 export async function getServerSideProps(context) {
   const { id } = context.params;

@@ -7,7 +7,7 @@ import { BsArrowDown, BsArrowRight } from 'react-icons/bs';
 import { motion } from 'framer-motion';
 
 // variants
-import { fadeIn } from '../../variants';
+import { fadeIn } from '../../../variants';
 
 // emailjs
 import emailjs from 'emailjs-com';

@@ -125,16 +125,16 @@ const aboutData = [
 
 //components
 
-import Avatar from '../../components/Avatar';
-import Circles from '../../components/Circles';
+import Avatar from '../../../components/Avatar';
+import Circles from '../../../components/Circles';
 
 // framer motion
 
 import {motion} from 'framer-motion';
-import { fadeIn } from '../../variants';
+import { fadeIn } from '../../../variants';
 
 import CountUp from 'react-countup';
-import Bulb from '../../components/Bulb';
+import Bulb from '../../../components/Bulb';
 
 const About = () => {
   const [index, setIndex] = useState(0);

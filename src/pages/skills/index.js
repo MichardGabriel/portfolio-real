@@ -1,13 +1,13 @@
 
 // components
-import SkillsSlider from '../../components/skills/SkillsSlider.jsx';
-import Bulb from '../../components/Bulb';
-import Circles from '../../components/Circles';
+import SkillsSlider from '../../../components/skills/SkillsSlider.jsx';
+import Bulb from '../../../components/Bulb.js';
+import Circles from '../../../components/Circles.js';
 
 // framer motion
 
 import { motion } from 'framer-motion';
-import {fadeIn} from '../../variants';
+import {fadeIn} from '../../../variants.js';
 
 
  const Services = () => {
